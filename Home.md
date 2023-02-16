@@ -8,4 +8,4 @@ This will provide some tips on preparing you for Capstone! The following will be
 - Objects with tasks
 - Kanban w/To-Do + In Progress + Done
 
-- Other things to add ✨flair✨ 
+- Optional things to add ✨flair✨ and other github wiki tips
