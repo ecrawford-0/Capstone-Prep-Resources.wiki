@@ -1,25 +1,51 @@
 ## Introduction
+The following will show how to create a basic kanban project board and some tips for organization. 
 ### Creating a Board
-To create a Kanban board, go to your profile->Projects->New Project
+_Note it seems the owner of the repo has to do this. If you are working in a group it's up to the owner of the repo to create the project board._
+To create a Kanban board, Go to the `Project` tab. Then click the green drop down arrow next to the `Lin a project` button. Select `New Project`
 
-<img width="838" alt="image" src="https://user-images.githubusercontent.com/59936853/219961289-eca13f4c-feb9-4b1f-9b90-9413671c3dfe.png">
+![image](https://user-images.githubusercontent.com/61421800/219962922-1b495569-87ea-4baf-990b-bfb30b07c37d.png)
 
-Select the board template and click "Create"
+Click the `New project` button. This will create a new board. Select Board view. Make sure to name the board with a descriptive name such as `Fall 2023 Capstone Kanban`. Since this is an example board I named mine `Capstone Prep Example Kanban Board`
 
-<img width="470" alt="image" src="https://user-images.githubusercontent.com/59936853/219961344-a76eeb3a-287b-4bfa-bfad-00e69b6edbde.png">
+ 
+![image](https://user-images.githubusercontent.com/61421800/219963171-e36827e0-a00b-42c2-aab0-2d40663c84ec.png)
+
+Then click "Create"
+
+![image](https://user-images.githubusercontent.com/61421800/219963231-95ed109e-6a93-4b7d-a96f-9bb09ffc23b9.png)
+
+Next it would be a good idea to make the board public. Boards are created private by default. To make the it public click the lock in the top left.
+
+![image](https://user-images.githubusercontent.com/61421800/219963916-a5d71c86-cd7f-4107-a2ec-02c09cb3f9cd.png)
+
+
+Then scroll to the bottom where it says Danger zone, change the visibility to public
+
+![image](https://user-images.githubusercontent.com/61421800/219963993-a5fb5364-3d10-4c7d-b66a-170730025493.png)
+
+After, go back to the project view, there should be a globe icon indicating the board has been made public 
+
+![image](https://user-images.githubusercontent.com/61421800/219964064-bcbdda48-5e0d-42db-83fb-e397199320d6.png)
 
 ### Adding Tasks 
 Click "Add item" on the bottom of any column to create a new task
 
-<img width="830" alt="New_Item" src="https://user-images.githubusercontent.com/59936853/219961467-9e99784d-5720-49d4-9f8e-775f780fade6.png">
+<img width="838" alt="New_Item" src="https://user-images.githubusercontent.com/59936853/219961467-9e99784d-5720-49d4-9f8e-775f780fade6.png">
 
 Enter a name and press enter. This will create a draft task.
 
 Click the three dots and "convert to issue" to make it into a task.
 
-<img width="268" alt="image" src="https://user-images.githubusercontent.com/59936853/219961554-a0331a9e-33ee-4080-bcf5-5ae556143468.png">
+<img width="838" alt="image" src="https://user-images.githubusercontent.com/59936853/219961554-a0331a9e-33ee-4080-bcf5-5ae556143468.png">
 
+When you convert to issue make sure to assign it to the appropriate repository. 
 
+![image](https://user-images.githubusercontent.com/61421800/219962024-5a2f5fd2-4d56-4088-8c88-373378b74762.png)
+
+### Labels 
+
+Labels can be very helpful things to add to tasks added and can help you track tasks better. To create custom labels go to 
 
 
 
