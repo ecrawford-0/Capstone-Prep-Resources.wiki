@@ -19,6 +19,14 @@ This page will show your repo's visibility, and any collaborators. Click the gre
 Search for their username and add them to the repo. This will send an invite out and the other person will need to respond to gain access.
 
 ![image](https://user-images.githubusercontent.com/61421800/219453455-2e5fc679-4c78-494e-ba99-740dfa284290.png)
- 
+
+Once they accept, they will respond they will be marked as a Collaborator
+
+![image](https://user-images.githubusercontent.com/61421800/219983120-b50ef096-8523-476d-82e3-56a503c6d434.png)
+
+
  **Do note that invites sent can expire if they don't respond** 
 
+## More resources 
+
+- https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility
