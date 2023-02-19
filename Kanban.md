@@ -45,7 +45,41 @@ When you convert to issue make sure to assign it to the appropriate repository.
 
 ### Labels 
 
-Labels can be very helpful things to add to tasks added and can help you track tasks better. To create custom labels go to 
+Labels can be very helpful things to add to tasks added and can help you track tasks better. To create custom labels go to the Issues tab and to the left of the green issues button there is a section called labels
+
+![image](https://user-images.githubusercontent.com/61421800/219980334-48fbe26a-dca3-41cc-9b0e-d2540ae2dc64.png)
 
 
+By default there are 9 different labels. To create a new label, click the green button that says `New label`. You can add a description and change the color if so desired. 
+
+![image](https://user-images.githubusercontent.com/61421800/219980525-9eb5a887-74c0-40dd-a4f6-08d4faa26f56.png)
+
+Then click `Create label`, the new label will show up
+
+![image](https://user-images.githubusercontent.com/61421800/219980551-117cdf18-7b14-40a2-a844-1c1c320cfce5.png)
+
+Going back to the kanban board, you can add tags to issues. Open an issue 
+
+![image](https://user-images.githubusercontent.com/61421800/219980589-aca58d6a-4a5c-42b5-a007-008121ced7ad.png)
+
+Then click the as many labels to a certain issue.
+
+![image](https://user-images.githubusercontent.com/61421800/219980755-e9c1d9f8-e977-4970-94ba-c93d8df96894.png)
+
+
+To view labels on the issue, click on the down arrow next to the kanboard view. This will bring a menu of different layouts. Select fields 
+
+![image](https://user-images.githubusercontent.com/61421800/219981043-c566addf-6ed5-4eb7-9142-2b1899b57f28.png)
+
+Select Labels, it will then update to be under a visible field
+
+![image](https://user-images.githubusercontent.com/61421800/219981080-5d11beac-ae0b-4e4f-b7fd-d4fae5c143e9.png)
+
+The kanban board will then show the updated issues with the corresponding labels. 
+
+![image](https://user-images.githubusercontent.com/61421800/219981098-735fe26f-71b7-450c-9711-32d6b03518e6.png)
+
+The board is an example of how I would use the kanban board with labels.
+
+_Blaise create a board_
 
