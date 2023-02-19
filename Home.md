@@ -4,7 +4,7 @@ This will provide some tips on preparing you for Capstone! The following will be
 - [Repo settings](https://github.com/ecrawford-0/Capstone-Prep-Resources/wiki/Repo-Settings)
 - [Wiki structure](https://github.com/ecrawford-0/Capstone-Prep-Resources/wiki/Wiki-Structure)
 - [Mind mapping](https://github.com/ecrawford-0/Capstone-Prep-Resources/wiki/Mind-mapping)
-- [Milestones]()
+- [Milestones](https://github.com/ecrawford-0/Capstone-Prep-Resources/wiki/Milestones)
 - [Objects with tasks](https://github.com/ecrawford-0/Capstone-Prep-Resources/wiki/Objectives-with-tasks)
 - [Kanban w/To-Do + In Progress + Done](https://github.com/ecrawford-0/Capstone-Prep-Resources/wiki/Kanban)
 
