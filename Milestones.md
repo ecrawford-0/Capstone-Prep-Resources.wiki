@@ -12,20 +12,22 @@ Then click the green `Create a Milestone to create a milestone`, give the Milest
 
 <img width="959" alt="image" src="https://user-images.githubusercontent.com/59936853/220783393-dac70e72-5bab-4d25-b147-96c7a672134b.png">
 
-### Adding Tasks to the Milestone
+## Adding Tasks to the Milestone
 Click on the Milestone and then click `New issue` to create a task for that milestone.
 
 
 <img width="929" alt="Untitled" src="https://user-images.githubusercontent.com/59936853/220784055-1b7b0fb0-76e7-4c12-9eb2-dcb1d6776560.png">
 
-
-From here you can name the task, give it a description, add assignee(s), and add labels.
+From the tasks you can name the task, give it a description, add assignee(s), and add labels.
 
 <img width="948" alt="image" src="https://user-images.githubusercontent.com/59936853/220784656-fbd0db4c-7e3f-4389-8afb-40bfa739a8be.png">
 
+<img width="953" alt="image" src="https://user-images.githubusercontent.com/59936853/220785362-5f7d6f5f-1f47-4eb7-859f-bb34973df29f.png">
+
+
 Custom labels can be added by scrolling to the bottom of the labels list and clicking `Edit labels`
 
-<img width="234" alt="ima2ge" src="https://user-images.githubusercontent.com/59936853/220784961-857766db-1ed6-42bd-8c5e-ead2dfcb92d8.png">
+<img width="237" alt="ima2ge" src="https://user-images.githubusercontent.com/59936853/220785664-04a3e26c-1a5b-4e26-8724-04f88317cfc0.png">
 
 From here you can create custom labels with unique colors and descriptions. Existing labels can be edited or deleted from here aswell.
 
