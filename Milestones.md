@@ -18,7 +18,7 @@ Click on the Milestone and then click `New issue` to create a task for that mile
 
 <img width="929" alt="Untitled" src="https://user-images.githubusercontent.com/59936853/220784055-1b7b0fb0-76e7-4c12-9eb2-dcb1d6776560.png">
 
-From the tasks you can name the task, give it a description, add assignee(s), and add labels.
+From the here you can name the task, give it a description, add assignee(s), and add labels.
 
 <img width="948" alt="image" src="https://user-images.githubusercontent.com/59936853/220784656-fbd0db4c-7e3f-4389-8afb-40bfa739a8be.png">
 
