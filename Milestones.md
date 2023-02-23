@@ -37,3 +37,5 @@ From here you can create custom labels with unique colors and descriptions. Exis
 
 
 ## More Resources
+
+[GitHub official Milestone documentation](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones)
