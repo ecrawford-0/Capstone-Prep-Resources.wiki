@@ -53,11 +53,19 @@ Its best to use sparingly, but they can be useful for drawing the eye to certain
 
 ## Sidebars and Footers
 
-Something that you can add to make the wiki more organized to add footers and sidebars. By default there are sidebars or footers created 
+Something that you can add to make the wiki more organized to add footers and sidebars. By default there are sidebars or footers created. On any page scroll to the bottom there is a button to add the footer. Note that the footers and sidebars will appear on every page. 
 
+![image](https://user-images.githubusercontent.com/61421800/221069836-bb00529b-cc00-46da-a571-ec19eb657fe8.png)
 
+For footers it may be helpful to add a link to the home page, sometimes I use a 🏠 emoji as a link too 
 
+![image](https://user-images.githubusercontent.com/61421800/221070564-59fa461a-f7d2-49c6-9cf8-8505e0a825e7.png)
 
+For sidebars there is more room, so you can add more information to it. It may be helpful to have links to most used pages or other landing page. 
 
+To add a sidebar, go to any page on the wiki, on the side there will be a button to add a sidebar 
 
+![image](https://user-images.githubusercontent.com/61421800/221071112-d76c57eb-9063-447e-a099-8cd7f51193bc.png)
+
+![image](https://user-images.githubusercontent.com/61421800/221071383-f7d90614-7186-4184-b298-bfa3dc1d7b78.png)
 
