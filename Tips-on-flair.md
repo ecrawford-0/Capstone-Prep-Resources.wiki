@@ -51,6 +51,13 @@ Its best to use sparingly, but they can be useful for drawing the eye to certain
 
 🎉 
 
+## Sidebars and Footers
+
+Something that you can add to make the wiki more organized to add footers and sidebars. By default there are sidebars or footers created 
+
+
+
+
 
 
 
