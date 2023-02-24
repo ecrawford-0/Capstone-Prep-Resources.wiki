@@ -79,12 +79,6 @@ The kanban board will then show the updated issues with the corresponding labels
 
 ![image](https://user-images.githubusercontent.com/61421800/219981098-735fe26f-71b7-450c-9711-32d6b03518e6.png)
 
-## Example 
-The board is an example of how I would use the kanban board with labels.
-
-_Blaise create a board and insert and image of the board and insert a link to it too._
-
-
 ## Resources 
 
 - https://docs.github.com/en/issues/planning-and-tracking-with-projects/creating-projects/creating-a-project
